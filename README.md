@@ -264,11 +264,6 @@ Acoplamento estático é o que está ligado; acoplamento dinâmico é como as pa
 
 ### GitHub
 
-<!-- A instância pública do github-readme-stats vive em rate limit. Se o card quebrar, faça deploy próprio (fork + Vercel + PAT) e troque a URL abaixo. -->
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=D4nRossi&show_icons=true&theme=tokyonight&include_all_commits=true&hide_border=true&rank_icon=github" alt="GitHub stats" />
-</p>
-
 <!--
   Calendário 3D de contribuições: gerado pelo workflow .github/workflows/profile-3d-contrib.yml
   Outras variações geradas na mesma pasta: profile-green-animate, profile-season-animate,
