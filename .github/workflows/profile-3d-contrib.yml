@@ -1,4 +1,4 @@
-# .github/workflows/profile-3d-contrib.yml  (OPCIONAL: alternativa 3D)
+# .github/workflows/profile-3d-contrib.yml
 # Gera o contribution graph em 3D (yoshi389111/github-profile-3d-contrib)
 # e commita os SVGs na pasta profile-3d-contrib/ do próprio branch main.
 

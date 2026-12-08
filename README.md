@@ -270,23 +270,13 @@ Acoplamento estático é o que está ligado; acoplamento dinâmico é como as pa
 </p>
 
 <!--
-  Animação do contribution graph: gerada pelo workflow .github/workflows/arcade-contrib.yml
-  Jogos gerados: pacman, breakout, galaga. Pra trocar, mude "pacman" no nome dos 3 arquivos abaixo.
+  Calendário 3D de contribuições: gerado pelo workflow .github/workflows/profile-3d-contrib.yml
+  Outras variações geradas na mesma pasta: profile-green-animate, profile-season-animate,
+  profile-night-view, profile-night-green, profile-night-rainbow, profile-gitblock.
 -->
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/D4nRossi/D4nRossi/output/pacman-contribution-graph-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/D4nRossi/D4nRossi/output/pacman-contribution-graph.svg">
-    <img alt="Pac-Man comendo o contribution graph" src="https://raw.githubusercontent.com/D4nRossi/D4nRossi/output/pacman-contribution-graph.svg">
-  </picture>
+  <img alt="Calendário 3D de contribuições" src="./profile-3d-contrib/profile-south-season-animate.svg">
 </p>
-
-<!--
-  Alternativa 3D (workflow .github/workflows/profile-3d-contrib.yml). Pra usar, troque o bloco acima por este:
-<p align="center">
-  <img alt="Contribution graph 3D" src="./profile-3d-contrib/profile-south-season-animate.svg">
-</p>
--->
 
 <p align="center">
   <sub>Menos mágica, mais arquitetura.</sub>
