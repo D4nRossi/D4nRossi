@@ -1,0 +1,31 @@
+# .github/workflows/profile-3d-contrib.yml  (OPCIONAL: alternativa 3D)
+# Gera o contribution graph em 3D (yoshi389111/github-profile-3d-contrib)
+# e commita os SVGs na pasta profile-3d-contrib/ do próprio branch main.
+
+name: GitHub-Profile-3D-Contrib
+
+on:
+  schedule:
+    - cron: "0 9 * * *"   # 09:00 UTC = 06:00 em Brasília
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+
+      - uses: yoshi389111/github-profile-3d-contrib@latest   # o README do projeto usa @latest; fixe uma tag de release se preferir
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          USERNAME: ${{ github.repository_owner }}
+
+      - name: Commit & Push
+        run: |
+          git config user.name github-actions
+          git config user.email github-actions@github.com
+          git add -A .
+          git commit -m "generated" && git push || echo "nada pra commitar"
